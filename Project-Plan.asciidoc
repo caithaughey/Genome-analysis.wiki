@@ -1,9 +1,5 @@
 #### Project plan - Transcriptomic and epigenomic characterization of the developing bat wing
 
-#### Overview of project
-Since bats are the only mammals that have evolved the ability to fly, we expect a difference in adaptation in their forelimbs that allow them to differentiate in comparison to their hindlimbs. Studies on the subject have mostly focused on understanding certain parts of the wing-formation process, however there is no fully comprehensive understanding of the specific elements that are involved in this process. Fairly recently a study was performed by a group of researchers (Eckalbar et al., 2016) with the aim of understanding the process of wing formation in bats at a larger scale, which included understanding both the regulatory elements and the genes and signaling processes involved in the process.
-The aim of this project is to replicate this original study to learn how to properly utilize some of the modern bioinformatics tools used for real life genome analyses, and to experience how these types of genome analyses are constructed, planned and performed in terms of time and data management, choosing the appropriate tools and software and interpreting the results obtained.
-
 #### Goals of the project and questions to be answered 
 The overall aim of the study is to identify and understand the genes that are involved in wing development in bats. More specifically there are certain research questions that hopefully can be answered by the analysis:
 To map the transcripts against the de novo genome assembly to identify where the genes are in a structural sense, and hopefully understand the functionality of the genes themselves.
